@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Scraper output — generated locally, not committed
+yc_companies_*.json
+yc_scrape_results.csv
+output/
